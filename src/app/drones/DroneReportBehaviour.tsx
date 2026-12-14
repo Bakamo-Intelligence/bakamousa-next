@@ -32,34 +32,34 @@ type MapState = {
 
 const MAP_STATES: Record<string, MapState> = {
   JAN: {
-    label: "SNAPSHOT: JANUARY BASELINE · 100% LOCKED REFERENCE AXES",
-    badge: "Baseline structure locked · Reference floor calibrated",
-    c1HaloR: 78, c1RingR: 44, c1Metric: "28.4% share (Baseline)",
-    c2HaloR: 88, c2RingR: 48, c2Metric: "31.0% share (Baseline)",
-    c4Opacity: 0.08, c4HaloR: 16, c4RingR: 10, c4Metric: "Unseen in Jan",
-    growing: "Lived Stakes · 31.0% (Jan Base)",
-    fading: "Sovereign Shield · 28.4% (Jan Base)",
-    emerging: "0.0% · Quiet airspace baseline",
+    label: "JANUARY, THE STARTING MONTH",
+    badge: "Starting month",
+    c1HaloR: 78, c1RingR: 44, c1Metric: "28.4% share (January)",
+    c2HaloR: 88, c2RingR: 48, c2Metric: "31.0% share (January)",
+    c4Opacity: 0.08, c4HaloR: 16, c4RingR: 10, c4Metric: "Not present in January",
+    growing: "My town, my tax, my son · 31.0% (January)",
+    fading: "Sovereign shield · 28.4% (January)",
+    emerging: "0.0% · Not present in January",
   },
   FEB: {
-    label: "SNAPSHOT: FEBRUARY READ · INHERITED STRUCTURE APPLIED",
-    badge: "Move > 95% chance floor · 2 shifts verified",
+    label: "FEBRUARY, READ WITH JANUARY'S STRUCTURE",
+    badge: "2 changes larger than chance",
     c1HaloR: 68, c1RingR: 38, c1Metric: "25.9% (-2.5 pts vs Jan)",
     c2HaloR: 102, c2RingR: 56, c2Metric: "34.6% (+3.6 pts vs Jan)",
-    c4Opacity: 0.78, c4HaloR: 42, c4RingR: 22, c4Metric: "6.8% NEW TOPIC POCKET",
-    growing: "Lived Stakes · 34.6% (+3.6 pts ★)",
-    fading: "Sovereign Shield · 25.9% (-2.5 pts)",
-    emerging: "6.8% · Civil Airspace Sightings formed",
+    c4Opacity: 0.78, c4HaloR: 42, c4RingR: 22, c4Metric: "6.8% · new topic",
+    growing: "My town, my tax, my son · 34.6% (+3.6 pts)",
+    fading: "Sovereign shield · 25.9% (-2.5 pts)",
+    emerging: "6.8% · Civil airspace incidents",
   },
   MAR: {
-    label: "SNAPSHOT: MARCH READ · CONTINUOUS MONTHLY TRACKING",
-    badge: "Move > 95% chance floor · 3 shifts verified",
+    label: "MARCH, READ WITH THE SAME STRUCTURE",
+    badge: "3 changes larger than chance",
     c1HaloR: 56, c1RingR: 31, c1Metric: "24.1% (-1.8 pts vs Feb)",
     c2HaloR: 118, c2RingR: 65, c2Metric: "38.2% (+3.6 pts vs Feb)",
     c4Opacity: 1, c4HaloR: 66, c4RingR: 35, c4Metric: "13.4% (+6.6 pts vs Feb)",
-    growing: "Lived Stakes · 38.2% (+7.2 cumulative ★)",
-    fading: "Sovereign Shield · 24.1% (-4.3 cumulative)",
-    emerging: "13.4% · Airspace Pocket contesting blame",
+    growing: "My town, my tax, my son · 38.2% (+7.2 pts since January)",
+    fading: "Sovereign shield · 24.1% (-4.3 pts since January)",
+    emerging: "13.4% · Civil airspace incidents",
   },
 };
 
@@ -67,94 +67,94 @@ type Evidence = { title: string; posts: Array<{ quote: string; meta: string }> }
 
 const EVIDENCE: Record<string, Evidence> = {
   lived_stakes: {
-    title: "POSTS BEHIND FIGURE: PERSONAL COST & ESCALATION RISK (38.2%)",
+    title: "POSTS BEHIND THE FIGURE: PERSONAL COST AND RISK OF ESCALATION (38.2%)",
     posts: [
-      { quote: "“Every minister talks about ‘European skies’, nobody talks about why our local hospital ward shut down the same month a new drone budget cleared.”", meta: "YOUTUBE · CIVIC VOICE" },
-      { quote: "“They call it autonomous deterrence until someone still has to sit in a trench operating it. Not with my son.”", meta: "REDDIT · CIVIC VOICE" },
+      { quote: "“Every minister talks about ‘European skies’, nobody talks about why our local hospital ward shut down the same month a new drone budget cleared.”", meta: "YOUTUBE · CITIZEN" },
+      { quote: "“They call it autonomous deterrence until someone still has to sit in a trench operating it. Not with my son.”", meta: "REDDIT · CITIZEN" },
     ],
   },
   sovereign_shield: {
-    title: "POSTS BEHIND FIGURE: SOVEREIGN DETERRENCE & AIRSPACE SHIELD (24.1%)",
+    title: "POSTS BEHIND THE FIGURE: SOVEREIGN DETERRENCE AND AIR DEFENCE (24.1%)",
     posts: [
-      { quote: "“Anyone watching eastern airspace knows unmanned air defense isn’t optional anymore. Either Europe builds its own shield or begs for one.”", meta: "REDDIT · CIVIC VOICE" },
-      { quote: "“Electronic warfare and counter-UAS around power grids and ports should have been funded five years ago.”", meta: "X · CIVIC VOICE" },
+      { quote: "“Anyone watching eastern airspace knows unmanned air defense isn’t optional anymore. Either Europe builds its own shield or begs for one.”", meta: "REDDIT · CITIZEN" },
+      { quote: "“Electronic warfare and counter-UAS around power grids and ports should have been funded five years ago.”", meta: "X · CITIZEN" },
     ],
   },
   staged_pretext: {
-    title: "POSTS BEHIND FIGURE: MANUFACTURED PRETEXT & SKEPTICISM (19.4%)",
+    title: "POSTS BEHIND THE FIGURE: STAGED PRETEXT AND DOUBTS ABOUT PROCUREMENT (19.4%)",
     posts: [
-      { quote: "“Zero wreckage, zero arrests, blurry night lights—yet within 24 hours lobbyists have the exact procurement bill ready to sign.”", meta: "X · CIVIC VOICE" },
-      { quote: "“Whenever public support dips, another ‘mystery drone’ conveniently buzzes an airport right before the evening news.”", meta: "YOUTUBE · CIVIC VOICE" },
+      { quote: "“Zero wreckage, zero arrests, blurry night lights—yet within 24 hours lobbyists have the exact procurement bill ready to sign.”", meta: "X · CITIZEN" },
+      { quote: "“Whenever public support dips, another ‘mystery drone’ conveniently buzzes an airport right before the evening news.”", meta: "YOUTUBE · CITIZEN" },
     ],
   },
   persona_taxpayer: {
-    title: "POSTS BEHIND PERSONA: OVERBURDENED LOCAL TAXPAYER (29%)",
+    title: "POSTS BEHIND THE PERSONA: THE OVERBURDENED LOCAL TAXPAYER (29%)",
     posts: [
-      { quote: "“Commuter rail is broken, municipal taxes went up again, and Berlin somehow finds endless credit lines for autonomous weapons.”", meta: "FACEBOOK · CIVIC VOICE" },
-      { quote: "“Ask ordinary families whether they feel safer from a reconnaissance drone contract or from affordable heating.”", meta: "YOUTUBE · CIVIC VOICE" },
+      { quote: "“Commuter rail is broken, municipal taxes went up again, and Berlin somehow finds endless credit lines for autonomous weapons.”", meta: "FACEBOOK · CITIZEN" },
+      { quote: "“Ask ordinary families whether they feel safer from a reconnaissance drone contract or from affordable heating.”", meta: "YOUTUBE · CITIZEN" },
     ],
   },
   persona_realist: {
-    title: "POSTS BEHIND PERSONA: SECURITY & INDUSTRIAL REALIST (21%)",
+    title: "POSTS BEHIND THE PERSONA: THE SECURITY AND INDUSTRY REALIST (21%)",
     posts: [
-      { quote: "“Modern deterrence is software iteration speed and mass-producible drones, not ten-year legacy procurement paperwork.”", meta: "REDDIT · CIVIC VOICE" },
-      { quote: "“Keeping dual-use autonomy R&D inside domestic engineering hubs is the smartest industrial policy we actually have left.”", meta: "LINKEDIN · CIVIC VOICE" },
+      { quote: "“Modern deterrence is software iteration speed and mass-producible drones, not ten-year legacy procurement paperwork.”", meta: "REDDIT · CITIZEN" },
+      { quote: "“Keeping dual-use autonomy R&D inside domestic engineering hubs is the smartest industrial policy we actually have left.”", meta: "LINKEDIN · CITIZEN" },
     ],
   },
   topic_industrial: {
-    title: "POSTS BEHIND TOPIC: COUNTER-UAS TECH & REGIONAL JOBS (71% SUPPORTIVE)",
+    title: "POSTS BEHIND THE TOPIC: COUNTER-DRONE TECHNOLOGY AND REGIONAL JOBS (SUPPORTERS LEAD, 71%)",
     posts: [
-      { quote: "“Autonomous interceptors that protect grid substations without risking pilots are the easiest defense investment to justify.”", meta: "REDDIT · CIVIC VOICE" },
-      { quote: "“High-skill robotics startups in Bavaria hiring hundreds of software engineers beat importing foreign systems every time.”", meta: "YOUTUBE · CIVIC VOICE" },
+      { quote: "“Autonomous interceptors that protect grid substations without risking pilots are the easiest defense investment to justify.”", meta: "REDDIT · CITIZEN" },
+      { quote: "“High-skill robotics startups in Bavaria hiring hundreds of software engineers beat importing foreign systems every time.”", meta: "YOUTUBE · CITIZEN" },
     ],
   },
   topic_airports: {
-    title: "POSTS BEHIND TOPIC: CIVIL AIRPORT OVERFLIGHTS (51% VS 49% COLLISION)",
+    title: "POSTS BEHIND THE TOPIC: FLIGHTS OVER AIRPORTS (EVENLY MATCHED, 51% TO 49%)",
     posts: [
-      { quote: "“Russian hybrid reconnaissance is testing response times over Leipzig/Halle and industrial parks in plain sight.”", meta: "X · SUPPORTIVE POLE" },
-      { quote: "“Convenient how an unverified hobby quadcopter becomes a ‘hybrid war emergency’ the week defense budgets hit committee.”", meta: "X · ADVERSARIAL POLE" },
+      { quote: "“Russian hybrid reconnaissance is testing response times over Leipzig/Halle and industrial parks in plain sight.”", meta: "X · SUPPORTER" },
+      { quote: "“Convenient how an unverified hobby quadcopter becomes a ‘hybrid war emergency’ the week defense budgets hit committee.”", meta: "X · OPPONENT" },
     ],
   },
   plat_x: {
-    title: "PLATFORM SAMPLE: X / MICROBLOGS (34.0% SHARE · +4.8 PTS)",
+    title: "POSTS FROM X / MICROBLOGS (34.0% SHARE · +4.8 PTS)",
     posts: [
       { quote: "“Breaking: Flight operations paused again after nocturnal drone sighting near cargo hub—still no legal authority to jam.”", meta: "X · REAL-TIME THREAD" },
       { quote: "“Notice how fast an unconfirmed sighting turns into calls for emergency powers.”", meta: "X · QUOTE REPLY" },
     ],
   },
   plat_youtube: {
-    title: "PLATFORM SAMPLE: YOUTUBE COMMENTS (28.5% SHARE · +3.1 PTS)",
+    title: "POSTS FROM YOUTUBE COMMENTS (28.5% SHARE · +3.1 PTS)",
     posts: [
       { quote: "“Watched the whole 40-minute documentary on AI loitering munitions and nobody once asked who pays off the debt.”", meta: "YOUTUBE · DOCUMENTARY THREAD" },
       { quote: "“Politicians talk lightly about deterrence because their own kids won’t be drafted.”", meta: "YOUTUBE · TALK SHOW CLIP" },
     ],
   },
   plat_reddit: {
-    title: "PLATFORM SAMPLE: REDDIT & FORUMS (21.2% SHARE)",
+    title: "POSTS FROM REDDIT AND FORUMS (21.2% SHARE)",
     posts: [
       { quote: "“Software-defined EW resilience matters far more than airframe aesthetics—look at how fast frequencies adapt.”", meta: "REDDIT · TECH THREAD" },
       { quote: "“Good breakdown of how European startups are closing the autonomy gap with US primes.”", meta: "REDDIT · INDUSTRY SUB" },
     ],
   },
   plat_tiktok: {
-    title: "PLATFORM SAMPLE: TIKTOK & SHORT VIDEO (16.3% SHARE)",
+    title: "POSTS FROM TIKTOK AND SHORT VIDEO (16.3% SHARE)",
     posts: [
       { quote: "“POV: You turned 18 right when everyone started arguing about drone warfare and conscription forms.”", meta: "TIKTOK · YOUTH CREATOR" },
       { quote: "“FPV clips make people realize old military playbooks are completely obsolete.”", meta: "TIKTOK · COMMENT THREAD" },
     ],
   },
   maker_primes: {
-    title: "MAKER FOOTPRINT: ESTABLISHED PRIMES (64% OF MAKER CONVERSATION)",
+    title: "POSTS ABOUT ESTABLISHED COMPANIES (64% OF POSTS ABOUT MAKERS)",
     posts: [
-      { quote: "“Short-range counter-drone air defense from Rheinmetall and Hensoldt radars is what actually closes the gap around bases.”", meta: "REDDIT · CIVIC VOICE" },
-      { quote: "“Big prime contractors capture the special fund while parliament barely audits unit cost.”", meta: "X · CIVIC VOICE" },
+      { quote: "“Short-range counter-drone air defense from Rheinmetall and Hensoldt radars is what actually closes the gap around bases.”", meta: "REDDIT · CITIZEN" },
+      { quote: "“Big prime contractors capture the special fund while parliament barely audits unit cost.”", meta: "X · CITIZEN" },
     ],
   },
   maker_challengers: {
-    title: "MAKER FOOTPRINT: AUTONOMOUS & AI CHALLENGERS (36% · +8.2 PTS)",
+    title: "POSTS ABOUT NEWER MAKERS OF AUTONOMOUS SYSTEMS (36% · +8.2 PTS)",
     posts: [
-      { quote: "“Helsing, Quantum Systems and ARX Robotics prove European defense tech can move at startup speed instead of ten-year cycles.”", meta: "LINKEDIN / X · CIVIC VOICE" },
-      { quote: "“Venture-backed AI drone startups are suddenly everywhere in policy panels—people want to know what autonomy rules apply.”", meta: "REDDIT · CIVIC VOICE" },
+      { quote: "“Helsing, Quantum Systems and ARX Robotics prove European defense tech can move at startup speed instead of ten-year cycles.”", meta: "LINKEDIN / X · CITIZEN" },
+      { quote: "“Venture-backed AI drone startups are suddenly everywhere in policy panels—people want to know what autonomy rules apply.”", meta: "REDDIT · CITIZEN" },
     ],
   },
 };
@@ -332,7 +332,7 @@ function confirmWaitlist(signUp: SignUp) {
   const chosen = selectedCorridors();
   setInputValue("hero-email-input", signUp.email);
   byId("hero-waitlist-success")?.classList.remove("hidden");
-  setText("hero-submit-btn", "Registered ✓");
+  setText("hero-submit-btn", "On the waitlist ✓");
 
   setInputValue("main-email", signUp.email);
   const details = byId("confirmation-details");
@@ -342,10 +342,10 @@ function confirmWaitlist(signUp: SignUp) {
     address.textContent = signUp.email;
     const corridors = document.createElement("span");
     corridors.className = "font-mono text-xs text-amberBright block mt-2";
-    corridors.textContent = `Priority Corridors: ${chosen.join(" · ")}`;
+    corridors.textContent = `Countries of interest: ${chosen.join(" · ")}`;
     const from = [signUp.role, signUp.organization].filter(Boolean).join(", ");
     details.replaceChildren(
-      "Confirmation logged for ",
+      "We have noted ",
       address,
       from ? ` (${from}).` : ".",
       document.createElement("br"),
