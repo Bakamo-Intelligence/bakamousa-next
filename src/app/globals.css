@@ -32,6 +32,20 @@
   --color-foreground: var(--text-primary);
 }
 
+/* Colours of the Drone Report page (/drones). No other page uses them. */
+@theme {
+  --color-obsidian: #0b0d11;
+  --color-surface: #12161e;
+  --color-elevated: #171c26;
+  --color-hairline: #232a38;
+  --color-offwhite: #f1f3f7;
+  --color-slateText: #949fb1;
+  --color-amberRadar: #d99b26;
+  --color-amberBright: #e5a93c;
+  --color-tealTactical: #2dd4bf;
+  --color-coralSignal: #f87171;
+}
+
 /* ─── Base ─── */
 html {
   scroll-behavior: smooth;

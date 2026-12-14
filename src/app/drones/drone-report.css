@@ -1,0 +1,63 @@
+/* Styles for the Drone Report page only. The colours (obsidian, surface,
+   amberRadar and so on) are declared in globals.css. */
+
+.drone-report {
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  background-color: #0b0d11;
+  color: #f1f3f7;
+  overflow-x: clip;
+}
+
+/* The site bar and the report bar are both pinned, so a link to a part has to
+   stop below them. */
+.drone-report section {
+  scroll-margin-top: 5rem;
+}
+
+.drone-report ::selection {
+  background-color: rgba(217, 155, 38, 0.3);
+  color: #f1f3f7;
+}
+
+.drone-report .bg-radar-grid {
+  background-image:
+    linear-gradient(to right, rgba(35, 42, 56, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 42, 56, 0.35) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.drone-report .bg-fine-grid {
+  background-image: radial-gradient(rgba(148, 159, 177, 0.16) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.drone-report .map-cluster {
+  transition: all 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.drone-report .map-node {
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes droneReportPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.25);
+  }
+}
+
+.drone-report .pulse-dot {
+  animation: droneReportPulse 2.4s infinite ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drone-report .pulse-dot {
+    animation: none;
+  }
+}
