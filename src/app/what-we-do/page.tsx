@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Cormorant_Garamond } from "next/font/google";
+import DroneReportBox from "@/components/DroneReportBox";
 import { BOOKING_HREF } from "@/lib/booking";
 import { PRODUCTS } from "@/lib/products";
 import { CLOSING, INTRO, PRODUCT_BLOCKS } from "@/lib/whatWeDo";
@@ -55,6 +56,17 @@ export default function WhatWeDoPage() {
               {INTRO}
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* The Drone Report */}
+      <section
+        className="px-6 pt-24 md:pt-32"
+        data-analytics-section="what_we_do_drone_report"
+        data-analytics-label="The Drone Report"
+      >
+        <div className="mx-auto max-w-6xl">
+          <DroneReportBox headingClassName={cormorant.className} />
         </div>
       </section>
 
