@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
+import DroneReportBanner from "@/components/DroneReportBanner";
 import SocialTruthHome, { pickHeroVideo } from "@/components/SocialTruthHome";
 import { HOME_FAQ_SCHEMA } from "@/lib/home-faq";
 
@@ -20,6 +21,7 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_FAQ_SCHEMA) }}
       />
+      <DroneReportBanner />
       <SocialTruthHome heroVideo={heroVideo} />
     </main>
   );

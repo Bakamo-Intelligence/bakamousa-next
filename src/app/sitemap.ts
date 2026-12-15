@@ -7,7 +7,7 @@ import { SITE_URL } from "@/lib/site-url";
 const STATIC_PAGES: Array<{ path: string; lastModified: string }> = [
   { path: "", lastModified: "2026-11-11" },
   { path: "/about", lastModified: "2026-11-11" },
-  { path: "/what-we-do", lastModified: "2026-11-11" },
+  { path: "/what-we-do", lastModified: "2026-12-15" },
   { path: "/our-method", lastModified: "2026-11-11" },
   { path: "/our-method/luhmann", lastModified: "2026-10-13" },
   { path: "/technology", lastModified: "2026-11-11" },
